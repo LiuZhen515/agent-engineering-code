@@ -1,0 +1,14 @@
+{
+  "test_cases": [
+    {
+      "id": "tc_001",
+      "variables": {"query": "Python 列表排序"},
+      "expected": {"answer": "sorted()"}
+    },
+    {
+      "id": "tc_002",
+      "variables": {"query": "Python 字典合并"},
+      "expected": {"answer": "update()"}
+    }
+  ]
+}
