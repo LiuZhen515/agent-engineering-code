@@ -3,7 +3,7 @@
 《智能体工程：从一句话到一个闭环》（Prompt · Context · Harness · Loop）的配套代码仓库。
 
 > **代码仓库地址**：https://github.com/LiuZhen515/agent-engineering-code
-> **书稿仓库地址**：https://github.com/LiuZhen515/agent-engineering
+> **书稿仓库地址**：https://github.com/LiuZhen515/agent_engineering
 > 请先克隆本仓库，然后按照以下说明配置环境并运行各章代码。
 
 ---
